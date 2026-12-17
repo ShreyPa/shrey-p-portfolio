@@ -105,33 +105,89 @@
             <div class="section-index">02 / SELECTED WORK</div>
             <h2 id="work-title">Projects</h2>
           </div>
-          <span class="count">[ 00 ]</span>
+          <span class="count">[ 04 ]</span>
         </div>
 
-        <div class="empty-projects reveal">
-          <div class="empty-visual" aria-hidden="true">
-            <span class="corner corner-tl"></span>
-            <span class="corner corner-tr"></span>
-            <span class="corner corner-bl"></span>
-            <span class="corner corner-br"></span>
-            <div class="orbit orbit-one"></div>
-            <div class="orbit orbit-two"></div>
-            <div class="empty-core">+</div>
-          </div>
-          <div class="empty-copy">
-            <span class="build-label"><i></i> BUILD STATUS</span>
-            <h3>In development.</h3>
-            <p>
-              A few things are taking shape behind the scenes. They’ll appear
-              here when they’re ready to be useful—not just finished.
-            </p>
-          </div>
-          <div class="progress-readout" aria-label="Portfolio progress: in progress">
-            <span>PROGRESS</span>
-            <div class="progress-track"><i></i></div>
-            <span>WIP</span>
-          </div>
-        </div>
+        <ol class="project-list">
+          <li class="project reveal">
+            <span class="project-index">01</span>
+            <div class="project-main">
+              <div class="project-title-row">
+                <h3>TinyCloud</h3>
+                <span class="project-status status-live"><i></i> 49 TESTS PASSING</span>
+              </div>
+              <p>
+                A lightweight container management platform. A Flask REST API
+                keeps application records in PostgreSQL in sync with real Docker
+                containers, with managed-container permission checks and CI on
+                every push.
+              </p>
+              <ul class="project-tags" aria-label="Built with">
+                <li>Python</li><li>Flask</li><li>PostgreSQL</li><li>Docker</li><li>pytest</li><li>GitHub Actions</li>
+              </ul>
+            </div>
+            <a class="project-link" href="https://github.com/ShreyPa/TinyCloud" target="_blank" rel="noreferrer">
+              <span>View code</span><span aria-hidden="true">↗</span>
+            </a>
+          </li>
+
+          <li class="project reveal">
+            <span class="project-index">02</span>
+            <div class="project-main">
+              <div class="project-title-row">
+                <h3>E-Commerce Store</h3>
+                <span class="project-status status-wip"><i></i> IN PROGRESS</span>
+              </div>
+              <p>
+                A full-stack store backend with JWT authentication, built on
+                Express and MongoDB, with Redis caching and Stripe payments next
+                on the roadmap.
+              </p>
+              <ul class="project-tags" aria-label="Built with">
+                <li>Node.js</li><li>Express</li><li>MongoDB</li><li>JWT</li><li>Redis</li><li>Stripe</li>
+              </ul>
+            </div>
+            <a class="project-link" href="https://github.com/ShreyPa/e-commerce-project" target="_blank" rel="noreferrer">
+              <span>View code</span><span aria-hidden="true">↗</span>
+            </a>
+          </li>
+
+          <li class="project reveal">
+            <span class="project-index">03</span>
+            <div class="project-main">
+              <div class="project-title-row">
+                <h3>OBotz Olympiad Rover</h3>
+                <span class="project-status status-award"><i></i> AWARD WINNER</span>
+              </div>
+              <p>
+                An autonomous rover built for the National OBotz Robotics
+                Olympiad, with obstacle avoidance and an onboard waste-collection
+                system.
+              </p>
+              <ul class="project-tags" aria-label="Built with">
+                <li>Arduino</li><li>C++</li><li>Sensors</li><li>Robotics</li>
+              </ul>
+            </div>
+            <span class="project-link project-link-muted">Hardware</span>
+          </li>
+
+          <li class="project reveal">
+            <span class="project-index">04</span>
+            <div class="project-main">
+              <div class="project-title-row">
+                <h3>Mars Rover</h3>
+              </div>
+              <p>
+                An Arduino-powered rover that navigates on its own, using IR and
+                ultrasonic sensors to detect and steer around obstacles.
+              </p>
+              <ul class="project-tags" aria-label="Built with">
+                <li>Arduino</li><li>C++</li><li>IR</li><li>Ultrasonic</li>
+              </ul>
+            </div>
+            <span class="project-link project-link-muted">Hardware</span>
+          </li>
+        </ol>
       </section>
 
       <section id="contact" class="contact section-shell" aria-labelledby="contact-title">
